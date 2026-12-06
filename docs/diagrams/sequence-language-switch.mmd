@@ -1,0 +1,21 @@
+sequenceDiagram
+    title Language switching (FR-01, FR-02, FR-03)
+    actor V as Visitor
+    participant B as Browser
+    participant M as main.js
+    participant C as content.js (CONTENT)
+    participant S as localStorage
+    V->>B: Open https://site/?lang=ru
+    B->>M: DOMContentLoaded
+    M->>M: pickLanguage(): ?lang > localStorage > navigator.language > "en"
+    M->>S: getItem("lang")
+    S-->>M: null or "kk"/"ru"/"en"
+    M->>C: CONTENT["ru"]
+    C-->>M: strings for ru
+    M->>B: set textContent of every [data-i18n], document.title, meta description, html lang="ru"
+    V->>B: Click button data-testid="lang-kk"
+    B->>M: click handler
+    M->>C: CONTENT["kk"]
+    M->>B: apply strings, html lang="kk", aria-pressed on buttons
+    M->>S: setItem("lang","kk")
+    Note over M,S: If localStorage is blocked, the language still switches; only memory is lost.

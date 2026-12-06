@@ -1,0 +1,19 @@
+flowchart LR
+    subgraph Host["InfinityFree (HTTPS) /htdocs = src/"]
+        HTML["index.html<br/>semantic sections with data-section<br/>and data-i18n keys"]
+        CSS["css/style.css<br/>layout, themes, focus, reduced motion"]
+        CONTENT["js/content.js<br/>CONTENT = { kk, ru, en }<br/>all text, titles, form messages"]
+        MAIN["js/main.js<br/>language switcher, nav, form validation"]
+        ICONS["img/*.svg<br/>own simple icons"]
+        HTACCESS[".htaccess<br/>force HTTPS, security headers"]
+    end
+    Visitor((Visitor browser)) -->|HTTPS GET| HTML
+    HTML --> CSS
+    HTML --> CONTENT
+    HTML --> MAIN
+    HTML --> ICONS
+    MAIN -->|reads| CONTENT
+    MAIN -->|textContent only| HTML
+    MAIN -->|lang| LS[(localStorage)]
+    MAIN -->|mailto: on valid submit| Mail[Visitor's email app]
+    HTACCESS -.->|redirect http to https| Visitor
