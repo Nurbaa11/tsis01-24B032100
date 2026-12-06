@@ -1,4 +1,9 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
+URL: https://nurbekturaly.freedev.app/
+Commit: v1.0 (full SHA: git rev-parse v1.0, also entered in the submission form)
+Test credentials: not required (the site has no login)
 Known limitations:
+- Text is filled by JavaScript: without JavaScript, and for search engines, mainly English is shown; Kazakh/Russian visitors briefly see English before switching
+- Contact form opens the visitor's email app (mailto); it does not send messages by itself
+- Free hosting: InfinityFree anti-bot JavaScript challenge sets a __test cookie and blocks non-browser tools such as curl; no uptime guarantee
+- Manual test with another person recorded only an overall verdict
+- No teacher checkpoint meetings took place

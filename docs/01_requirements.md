@@ -130,8 +130,8 @@ precedes `src/`). IDs are stable and used in `requirements.csv`,
 | 4 | Agentic code review and fixes | 2 | done |
 | 5 | Language memory and `?lang=` (FR-03), navigation and back-to-top (FR-12) | 2 | done |
 | 6 | Contact form with translated validation (FR-10) | 2 | done |
-| 7 | Deployment to InfinityFree over HTTPS and hosted-site tests | 2 | see `06_deployment.md` |
-| 8 | Manual test with another person | 2 | see `04_testing.md` |
+| 7 | Deployment to InfinityFree over HTTPS and hosted-site tests | 2 | done (17/17 on the deployed site) |
+| 8 | Manual test with another person | 2 | done (M-01, overall verdict only) |
 
 Iteration 1 produced a working local version. Iteration 2 added the items
 ranked 4 to 8 after reviewing iteration 1. What changed at each teacher
