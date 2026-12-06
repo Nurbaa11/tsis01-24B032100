@@ -63,6 +63,7 @@ See the section "Manual test with another person" at the end of this file.
 | D-05 | Review R-03 | Privacy text "no cookies" may be false on the free host | Reworded: the site sets none; the host may set a technical cookie | commit `f9699c9` |
 | D-06 | Review R-05 | `overflow-x: hidden` could hide real overflow | Removed; re-measured 0 px overflow | T-05 PASS |
 | D-07 | Review R-12 | `?lang=` was written into every URL | Only kept when already present | commit `c695e8d` |
+| D-09 | My own check on the deployed site (screenshots, 20:40) | After re-uploading, new subject and project cards were empty. The server had the new `content.js` (verified in a fresh browser), but my browser used a cached old copy, and missing keys were rendered as empty text. | Cache-busting `?v=1.1` on CSS/JS links; `main.js` keeps the HTML default text when a key is missing | `src/index.html`, `src/js/main.js`; deployed re-test |
 | D-08 | Checker | Test script crashed on Kazakh output (cp1251 console) and read `CONTENT` and the `mailto:` link wrongly | Checker fixed; site unchanged | `ai/exchange-04.md` |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup

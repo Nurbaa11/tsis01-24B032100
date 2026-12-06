@@ -148,7 +148,7 @@
   "category": "performance",
   "steps": "Load page, sum response bodies",
   "expected": "under 200 KB, no external requests",
-  "actual": "6 responses, 56784 bytes",
+  "actual": "6 responses, 56941 bytes",
   "result": "PASS",
   "date": "2026-12-06",
   "evidence": ""

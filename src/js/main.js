@@ -47,7 +47,11 @@
     current = isLang(lang) ? lang : 'en';
     document.documentElement.lang = current;
 
-    each('[data-i18n]', function (el) { el.textContent = t(el.getAttribute('data-i18n')); });
+    // Keep the HTML default text if a key is missing (e.g. a stale cached content.js).
+    each('[data-i18n]', function (el) {
+      var text = t(el.getAttribute('data-i18n'));
+      if (text) { el.textContent = text; }
+    });
     each('[data-i18n-placeholder]', function (el) { el.setAttribute('placeholder', t(el.getAttribute('data-i18n-placeholder'))); });
     each('[data-i18n-aria]', function (el) { el.setAttribute('aria-label', t(el.getAttribute('data-i18n-aria'))); });
     each('[data-i18n-alt]', function (el) { el.setAttribute('alt', t(el.getAttribute('data-i18n-alt'))); });
