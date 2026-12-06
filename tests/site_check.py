@@ -234,6 +234,13 @@ def run(pw):
                 n: Object.keys(c.en || {}).length, empty: [...empty('kk'),...empty('ru'),...empty('en')],
                 untranslated: Object.keys(c.en||{}).filter(k => c.kk && c.ru && c.en[k].length > 12
                     && (c.kk[k] === c.en[k] || c.ru[k] === c.en[k]))}; }""")
+    # Language-neutral strings may legitimately be identical: personal name,
+    # technology lists, the word GitHub, an example email, official course titles.
+    neutral = ("brand.name", "intro.title", "contact.github", "contact.email.placeholder",
+               "footer.copy")
+    info["untranslated"] = [k for k in info["untranslated"] if k not in neutral
+                            and not k.endswith(".stack") and not
+                            (k.startswith("subjects.") and k.endswith(".name"))]
     ok = info["kk"] == info["ru"] == info["en"] and info["n"] > 20 and not info["empty"] \
         and not info["untranslated"]
     record("T-12", "AC-01", "language", "Compare CONTENT keys and values across kk, ru, en",
