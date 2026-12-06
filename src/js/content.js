@@ -1,5 +1,5 @@
 /* All visible text of the site. Every language must have exactly the same keys.
-   Values marked "[TO CONFIRM: ...]" are placeholders for facts not yet confirmed. */
+   All facts were confirmed by the site owner on 2026-12-06. */
 'use strict';
 
 const CONTENT = {
@@ -31,9 +31,9 @@ const CONTENT = {
     'education.kbtu.meta': 'Алматы, Қазақстан',
     'education.kbtu.text': 'Қазір осы университетте оқимын.',
     'education.major.label': 'Мамандығым:',
-    'education.major.value': '[TO CONFIRM: мамандығым]',
+    'education.major.value': 'Ақпараттық жүйелер (Information Systems), 3-курс',
     'education.school.name': 'Бұрынғы мектебім',
-    'education.school.value': '[TO CONFIRM: бітірген мектебім]',
+    'education.school.value': '5–9 сыныптарда лицейде оқыдым, 10–11 сыныптарды IQanat High School of Burabay мектебінде оқып, оны бітірдім.',
 
     'subjects.title': 'Оқыған пәндерім',
     'subjects.pp2.name': 'Programming Principles 2',
@@ -41,15 +41,15 @@ const CONTENT = {
     'subjects.se.name': 'Software Engineering',
     'subjects.se.text': 'Талаптарды жазу, UML модельдеу, тестілеу және жасанды интеллект көмегімен әзірлеу.',
     'subjects.more.name': 'Басқа пәндер',
-    'subjects.more.text': '[TO CONFIRM: оқыған пәндерімнің толық тізімі]',
+    'subjects.more.text': 'Programming Principles 1, Databases, Statistics, Algorithms and Data Structures (ADS), Web Development және Information Systems бағдарламасының басқа да пәндері.',
 
     'activities.title': 'Белсенділік және жетістіктер',
     'activities.hobbies.name': 'Хобби',
-    'activities.hobbies.text': '[TO CONFIRM: хоббиім]',
+    'activities.hobbies.text': 'Футбол, шахмат және Counter-Strike 2 ойыны.',
     'activities.achievements.name': 'Жетістіктер',
-    'activities.achievements.text': '[TO CONFIRM: жетістіктерім]',
+    'activities.achievements.text': 'IQanat High School of Burabay мектебінің іріктеуінен өтіп, финалист атанып, сол мектепті бітірдім.',
     'activities.extra.name': 'Сабақтан тыс іс-шаралар',
-    'activities.extra.text': '[TO CONFIRM: сабақтан тыс белсенділігім]',
+    'activities.extra.text': 'Кіші оқушыларға куратор болдым.',
 
     'projects.title': 'Жобалар',
     'projects.eventhub.name': 'EventHub (топтық жоба)',
@@ -64,7 +64,7 @@ const CONTENT = {
     'projects.link': 'GitHub профилім',
 
     'plans.title': 'Болашақ жоспарлар',
-    'plans.text': '[TO CONFIRM: оқу және мансап жоспарларым]',
+    'plans.text': 'IT саласында кәсіби тұрғыда өсіп, қаржылық тұрғыдан тәуелсіз болуды және өз сенімім мен құндылықтарыма адал болуды мақсат етемін.',
 
     'contact.title': 'Байланыс',
     'contact.lead': 'Маған GitHub немесе төмендегі форма арқылы хабарласу ең оңай. Телефон нөмірімді жарияламаймын.',
@@ -125,9 +125,9 @@ const CONTENT = {
     'education.kbtu.meta': 'Алматы, Казахстан',
     'education.kbtu.text': 'Сейчас учусь здесь.',
     'education.major.label': 'Специальность:',
-    'education.major.value': '[TO CONFIRM: специальность]',
+    'education.major.value': 'Информационные системы (Information Systems), 3 курс',
     'education.school.name': 'Школа',
-    'education.school.value': '[TO CONFIRM: школа, которую я окончил]',
+    'education.school.value': 'С 5 по 9 класс учился в лицее, 10–11 классы окончил в IQanat High School of Burabay.',
 
     'subjects.title': 'Пройденные предметы',
     'subjects.pp2.name': 'Programming Principles 2',
@@ -135,15 +135,15 @@ const CONTENT = {
     'subjects.se.name': 'Software Engineering',
     'subjects.se.text': 'Требования, UML-моделирование, тестирование и разработка с помощью ИИ.',
     'subjects.more.name': 'Другие предметы',
-    'subjects.more.text': '[TO CONFIRM: полный список пройденных предметов]',
+    'subjects.more.text': 'Programming Principles 1, Databases, Statistics, Algorithms and Data Structures (ADS), Web Development и другие предметы программы Information Systems.',
 
     'activities.title': 'Деятельность и достижения',
     'activities.hobbies.name': 'Хобби',
-    'activities.hobbies.text': '[TO CONFIRM: хобби]',
+    'activities.hobbies.text': 'Футбол, шахматы и игра Counter-Strike 2.',
     'activities.achievements.name': 'Достижения',
-    'activities.achievements.text': '[TO CONFIRM: достижения]',
+    'activities.achievements.text': 'Прошёл отбор в IQanat High School of Burabay, стал финалистом и окончил эту школу.',
     'activities.extra.name': 'Внеучебная деятельность',
-    'activities.extra.text': '[TO CONFIRM: внеучебная деятельность]',
+    'activities.extra.text': 'Был куратором у младших школьников.',
 
     'projects.title': 'Проекты',
     'projects.eventhub.name': 'EventHub (командный проект)',
@@ -158,7 +158,7 @@ const CONTENT = {
     'projects.link': 'Профиль на GitHub',
 
     'plans.title': 'Планы на будущее',
-    'plans.text': '[TO CONFIRM: планы на учёбу и карьеру]',
+    'plans.text': 'Хочу расти как специалист в IT, добиться финансовой независимости и оставаться верным своей вере и ценностям.',
 
     'contact.title': 'Контакты',
     'contact.lead': 'Проще всего связаться со мной через GitHub или форму ниже. Номер телефона я не публикую.',
@@ -219,9 +219,9 @@ const CONTENT = {
     'education.kbtu.meta': 'Almaty, Kazakhstan',
     'education.kbtu.text': 'Current student.',
     'education.major.label': 'Major:',
-    'education.major.value': '[TO CONFIRM: major]',
+    'education.major.value': 'Information Systems, 3rd year',
     'education.school.name': 'Previous school',
-    'education.school.value': '[TO CONFIRM: previous high school]',
+    'education.school.value': 'Grades 5–9 at a lyceum; grades 10–11 at IQanat High School of Burabay, where I graduated.',
 
     'subjects.title': 'Completed subjects',
     'subjects.pp2.name': 'Programming Principles 2',
@@ -229,15 +229,15 @@ const CONTENT = {
     'subjects.se.name': 'Software Engineering',
     'subjects.se.text': 'Requirements, UML modelling, software testing and AI-assisted development.',
     'subjects.more.name': 'Other subjects',
-    'subjects.more.text': '[TO CONFIRM: full list of completed subjects]',
+    'subjects.more.text': 'Programming Principles 1, Databases, Statistics, Algorithms and Data Structures (ADS), Web Development and other courses of the Information Systems programme.',
 
     'activities.title': 'Activities and achievements',
     'activities.hobbies.name': 'Hobbies',
-    'activities.hobbies.text': '[TO CONFIRM: hobbies]',
+    'activities.hobbies.text': 'Football, chess and playing Counter-Strike 2.',
     'activities.achievements.name': 'Achievements',
-    'activities.achievements.text': '[TO CONFIRM: achievements]',
+    'activities.achievements.text': 'Passed the selection for IQanat High School of Burabay as a finalist and graduated from the school.',
     'activities.extra.name': 'Extracurricular activities',
-    'activities.extra.text': '[TO CONFIRM: extracurricular activities]',
+    'activities.extra.text': 'Worked as a curator for younger students.',
 
     'projects.title': 'Projects',
     'projects.eventhub.name': 'EventHub (team project)',
@@ -252,7 +252,7 @@ const CONTENT = {
     'projects.link': 'My GitHub profile',
 
     'plans.title': 'Future plans',
-    'plans.text': '[TO CONFIRM: future study and career plans]',
+    'plans.text': 'I want to grow as an IT professional, become financially independent and stay true to my faith and values.',
 
     'contact.title': 'Contact',
     'contact.lead': 'The easiest way to reach me is through GitHub or the form below. I do not publish a phone number.',

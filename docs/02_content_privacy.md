@@ -32,12 +32,13 @@ identical for all three languages.
 |---|---|---|
 | Full name | Public | Needed for a personal site and the course |
 | University (KBTU), major, year of study | Public | Required content |
-| Previous school (name and city) | Public | Required content; it identifies only a school, not a home |
+| Previous school: IQanat High School of Burabay (grades 10–11) | Public | Required content; it identifies only a school, not a home |
+| Lyceum attended in grades 5–9 | Public (type only) | The name is not published. It is not needed and identifies my home town. |
 | Completed subjects (names only) | Public | Required content |
 | Grades, GPA, transcripts | **Omitted** | Forbidden by the task; private |
 | Student ID 24B032100 | **Omitted from the site** | Private identifier. It appears only in the repository name and form, because the course requires it. |
 | Phone number, home address, date of birth | **Omitted** | Forbidden by the task; not needed |
-| Personal email address | **Omitted** | The form opens the visitor's mail app to my public address. No address is printed in the page text, which reduces scraping. |
+| Email address khodjabergen@gmail.com | Public | I chose to publish it (decision on 2026-12-06) as the main contact. It is shown as a mailto link and used by the form. Risk: spam. Accepted. |
 | GitHub username | Public | Professional link I control |
 | Photos of me | Omitted | Not needed; lowers risk |
 | Photos or names of other people (EventHub teammates) | **Omitted** | No permission collected; teammates are not named |
@@ -63,9 +64,10 @@ named, written permission will be requested first.
 
 ## Contact method
 
+* A visible email link, `khodjabergen@gmail.com`, published by my choice.
 * A link to my public GitHub profile, which opens in a new tab.
 * A contact form that checks name, email and message in the browser and
-  then opens the visitor's own email app with the message prepared
+  then opens the visitor's own email app with a message to that address
   (`mailto:`). The site stores and sends nothing, and needs no server
   script.
 * No phone number or home address anywhere.

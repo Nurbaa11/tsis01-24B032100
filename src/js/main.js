@@ -5,7 +5,7 @@
 
   var LANGS = ['kk', 'ru', 'en'];
   var STORAGE_KEY = 'lang';
-  var CONTACT_EMAIL = '[TO CONFIRM: public email]';
+  var CONTACT_EMAIL = 'khodjabergen@gmail.com';
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
   var MAX_MAILTO = 1800; // longer mailto: URLs are cut by some mail clients (review R-01)
 
