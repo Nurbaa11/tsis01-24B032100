@@ -1,1 +1,39 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch between Kazakh Russian and English on every main page with visible buttons,high,1
+FR-02,FR,,"Switching language updates all visible text, the page title, the meta description and html lang",high,1
+FR-03,FR,,The chosen language is remembered on the next visit and can be set with ?lang=kk|ru|en,medium,2
+FR-04,FR,,"The home page shows a short introduction (name, KBTU, focus)",high,1
+FR-05,FR,,"An education section shows KBTU, the major and the previous school",high,1
+FR-06,FR,,A subjects section lists completed subjects with short accurate descriptions,high,1
+FR-07,FR,,"An activities section shows hobbies, achievements and extracurricular activities",high,1
+FR-08,FR,,A projects section shows projects with safe public links only,high,1
+FR-09,FR,,A plans section describes future study or career plans,medium,1
+FR-10,FR,,"A contact section offers public professional links and a form that validates name, email and message with errors in the current language",high,2
+FR-11,FR,,A privacy section states what the site collects (nothing) and what it does not publish,high,1
+FR-12,FR,,"Navigation links jump to each section; a back-to-top link is available",medium,2
+NFR-01,NFR,,Layout works from 320 px to 1920 px with no horizontal scrolling at 375 px,high,1
+NFR-02,NFR,,Any section is reachable in at most two clicks or taps from the top of the page,medium,1
+NFR-03,NFR,,"Semantic landmarks, alt text on every image, visible keyboard focus, contrast at least 4.5:1, respects prefers-reduced-motion",high,1
+NFR-04,NFR,,"No phone, address, grades, documents, photos of others or tracking; the form stores nothing",high,1
+NFR-05,NFR,,"HTTPS only; no secrets in the repository; no http:// or third-party assets; user input never inserted as HTML",high,1
+NFR-06,NFR,,Total page weight under 200 KB and no external requests,medium,2
+NFR-07,NFR,,Content lives in one translation file separate from HTML and CSS,medium,1
+NFR-08,NFR,,"Works in current Chrome, Edge and Firefox on desktop and Chrome on Android",medium,2
+US-01,US,FR-01,"As a visitor I want to read the site in Kazakh, Russian or English so that I understand it in my language",high,1
+AC-01,AC,US-01,"Given any main page, When I select KK, RU or EN, Then all visible text changes to that language and html lang becomes kk, ru or en",high,1
+AC-02,AC,US-01,"Given I chose RU, When I reload the page, Then it opens in Russian",medium,2
+US-02,US,FR-05,As a teacher I want to see the student's education so that I can verify the required content,high,1
+AC-03,AC,US-02,"Given the education section, When I read it, Then it names KBTU, the major and the previous school in the chosen language",high,1
+US-03,US,FR-08,As a recruiter I want to see projects with links so that I can judge practical skills,high,1
+AC-04,AC,US-03,"Given the projects section, When I open a project link, Then a public HTTPS page opens in a new tab without errors",high,1
+US-04,US,NFR-01,As a phone user I want the site to fit my screen so that I can read it without zooming,high,1
+AC-05,AC,US-04,"Given a 375 px wide screen, When I scroll the whole page, Then there is no horizontal scrolling and the language buttons stay reachable",high,1
+US-05,US,FR-10,As a recruiter I want to send a message so that I can contact the student without a phone number,high,2
+AC-06,AC,US-05,"Given the contact form, When I submit it with an empty name or an invalid email, Then I see an error in the current language and nothing is sent",high,2
+AC-07,AC,US-05,"Given valid input, When I submit, Then my own email app opens with the message filled in",medium,2
+US-06,US,FR-11,As a visitor I want to know what data the site handles so that I can trust it,high,1
+AC-08,AC,US-06,"Given the privacy section, When I read it, Then it says the site stores and tracks nothing and lists what is not published",high,1
+US-07,US,NFR-03,As a keyboard or screen-reader user I want to navigate the site so that I can use it without a mouse,medium,2
+AC-09,AC,US-07,"Given only a keyboard, When I press Tab from the top, Then every link and button gets a visible focus outline in order and every image has alt text",medium,2
+US-08,US,NFR-05,As the site owner I want the site served securely so that visitors are not exposed to tampering,high,2
+AC-10,AC,US-08,"Given the public URL, When I open it with http://, Then the HTTPS version loads and no insecure asset is requested",high,2
