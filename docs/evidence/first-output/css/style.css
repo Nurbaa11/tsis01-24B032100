@@ -98,6 +98,7 @@ a:hover { color: var(--accent-dark); }
   min-width: 0;
   white-space: nowrap;
 }
+.brand span { overflow: hidden; text-overflow: ellipsis; }
 .brand:hover { color: #fff; }
 .brand img { flex: none; border-radius: 6px; }
 
@@ -263,12 +264,19 @@ main:focus { outline: none; }
 .footer-inner p { margin: 0; }
 
 /* ---------- Larger screens ---------- */
+@media (max-width: 420px) {
+  .header-inner { padding: .5rem .75rem 0; gap: .25rem .5rem; flex-wrap: wrap; }
+  .brand { flex: 1 1 0; font-size: .95rem; }
+  .lang-switch button { min-width: 2.5rem; padding: .25rem .4rem; }
+}
+
 @media (min-width: 640px) {
   .grid-2, .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (min-width: 960px) {
   .site-nav ul { justify-content: flex-start; justify-content: safe center; }
+
   .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .split { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); align-items: start; }
 }
