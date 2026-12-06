@@ -15,7 +15,7 @@ so no result is typed by hand.
 | After agentic review fixes | local | 15/17 | `test-results-review-fixes.json` |
 | After my facts were added | local | 16/17 (repository not yet created) | `test-results-facts.json` |
 | Release candidate | local | **17/17** | `test-results-local.json` |
-| Deployed site | public HTTPS URL | see `06_deployment.md` | `test-results-deployed.json` |
+| Deployed site | https://nurbekturaly.freedev.app/ | **17/17** | `test-results-deployed.json` |
 
 Areas covered: navigation and markers (T-11), three-language switching and
 memory (T-01, T-02, T-12, T-16), content (T-03, T-08), links (T-04),
@@ -42,11 +42,11 @@ Other checks:
 | AC-07 | US-05 / FR-10 | T-07 | PASS |
 | AC-08 | US-06 / FR-11 | T-08 | PASS |
 | AC-09 | US-07 / NFR-03 | T-09 | PASS |
-| AC-10 | US-08 / NFR-05 | T-10 (deployed run checks the http→https redirect) | see deployed run |
+| AC-10 | US-08 / NFR-05 | T-10 (deployed run: http → 301 → https) | PASS |
 
 Each AC appears in `docs/tests.csv` at least once. The results above are
-for the local release candidate. The deployed results are in
-`06_deployment.md` and in the deployed rows of `tests.csv`.
+from the deployed run (`T-` rows in `tests.csv`). The same checks also
+passed locally (`L-` rows).
 
 ## Manual user testing
 
@@ -84,13 +84,13 @@ for the local release candidate. The deployed results are in
 
 | Item | Record |
 |------|--------|
-| Tester | A classmate, A. D. The full name is withheld in this public repository; he agreed to test. |
+| Tester | A classmate, A. D. The full name is withheld in this public repository; they agreed to test. |
 | When | 6 December 2026, after deployment (between 20:40 and 20:50) |
-| Where | The public site https://nurbekturaly.freedev.app on his own device |
-| What he did | Opened the site and used it, including switching languages |
+| Where | The public site https://nurbekturaly.freedev.app on their own device |
+| What they did | Opened the site and used it, including switching languages |
 | Result reported | "Everything works." No defects were reported. |
-| Limitations | Only his overall verdict was recorded. I did not record a step-by-step protocol, timing or screenshots from his device, so this test is weaker evidence than the automated runs. |
+| Limitations | Only their overall verdict was recorded. I did not record a step-by-step protocol, timing or screenshots from their device, so this test is weaker evidence than the automated runs. |
 
 The defect found during manual checking was found by me, not the tester:
 D-09 (empty cards from a stale cached `content.js`), seen in my own browser
-on the deployed site and fixed before his test.
+on the deployed site and fixed before their test.
