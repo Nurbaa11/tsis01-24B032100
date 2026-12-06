@@ -63,8 +63,10 @@
     renderStatus();
   }
 
-  function saveLang(lang) {
-    try { window.localStorage.setItem(STORAGE_KEY, lang); } catch (e) { /* storage blocked */ }
+  function saveLang(lang, store) {
+    if (store) {
+      try { window.localStorage.setItem(STORAGE_KEY, lang); } catch (e) { /* storage blocked */ }
+    }
     try {
       var url = new URL(window.location.href);
       url.searchParams.set('lang', lang);
@@ -75,7 +77,7 @@
   function setLang(lang) {
     if (!isLang(lang)) { return; }
     applyLang(lang);
-    saveLang(lang);
+    saveLang(lang, true);
   }
 
   /* ---------- Contact form ---------- */
@@ -172,5 +174,5 @@
 
   var initial = detectLang();
   applyLang(initial);
-  saveLang(initial);
+  saveLang(initial, false); // keep ?lang= in the URL; store only an explicit click
 })();
