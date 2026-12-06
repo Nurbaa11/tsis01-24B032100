@@ -166,8 +166,8 @@ def run(pw):
         pass
     page.wait_for_timeout(500)
     mailto = page.evaluate("window.__mailto") or ""
-    if not mailto:
-        mailto = page.evaluate("window.__lastMailto || ''")
+    if not mailto:  # main.js keeps the built link on the form for testing
+        mailto = form.get_attribute("data-mailto") or ""
     new_reqs = [r for r in requests[before:] if not r.startswith(("data:", "mailto:"))]
     ok = mailto.startswith("mailto:") and "Test%20Visitor" in mailto.replace("+", "%20") \
         and not [r for r in new_reqs if urllib.parse.urlparse(r).netloc]
@@ -227,7 +227,7 @@ def run(pw):
            f"missing sections={missing}; charset={meta[0]}; viewport={meta[1]}; title={meta[2]!r}")
 
     # T-12 translation completeness: same keys, no empty strings
-    info = page.evaluate("""() => { const c = window.CONTENT || {};
+    info = page.evaluate("""() => { const c = (typeof CONTENT !== 'undefined') ? CONTENT : {};
         const keys = l => Object.keys(c[l] || {}).sort().join('|');
         const empty = l => Object.entries(c[l] || {}).filter(([k,v]) => !String(v).trim()).map(([k])=>k);
         return {kk: keys('kk'), ru: keys('ru'), en: keys('en'),
