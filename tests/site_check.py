@@ -278,6 +278,21 @@ def run(pw):
            "under 200 KB, no external requests", total < 200_000 and not third,
            f"{len(sizes)} responses, {total} bytes")
 
+    # T-17 form: a long Cyrillic message is refused with a translated message (review R-01)
+    page.goto(url("lang=ru"), wait_until="load")
+    form = page.locator('[data-section="contact"] form')
+    form.locator("input[name=name]").fill("Тест")
+    form.locator("input[name=email]").fill("visitor@example.com")
+    form.locator("textarea").fill("Привет " * 140)
+    form.locator("button[type=submit]").click()
+    page.wait_for_timeout(300)
+    status = page.locator("#cf-status").inner_text()
+    built = form.get_attribute("data-mailto")
+    record("T-17", "AC-06", "error handling",
+           "RU: submit a 980-character Cyrillic message",
+           "translated 'too long' message; no mailto link opened", bool(status) and not built
+           and "длинн" in status, f"status={status!r}; data-mailto set={bool(built)}")
+
     # T-15 desktop screenshots in all languages
     for lang in LANGS:
         page.goto(url(f"lang={lang}"), wait_until="load")

@@ -7,6 +7,7 @@
   var STORAGE_KEY = 'lang';
   var CONTACT_EMAIL = '[TO CONFIRM: public email]';
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  var MAX_MAILTO = 1800; // longer mailto: URLs are cut by some mail clients (review R-01)
 
   var current = 'en';
   var fieldErrors = { name: '', email: '', message: '' }; // field -> content key or ''
@@ -139,9 +140,17 @@
     if (button) { button.disabled = true; }
 
     var body = fields.name.value.trim() + ' <' + fields.email.value.trim() + '>\n\n' + fields.message.value.trim();
-    var href = 'mailto:' + encodeURIComponent(CONTACT_EMAIL) +
+    // The address is not %-encoded: some clients do not decode %40 (review R-02).
+    var href = 'mailto:' + CONTACT_EMAIL +
       '?subject=' + encodeURIComponent(t('contact.mail.subject')) +
       '&body=' + encodeURIComponent(body);
+    if (href.length > MAX_MAILTO) {
+      submitting = false;
+      if (button) { button.disabled = false; }
+      statusKey = 'contact.status.toolong';
+      renderStatus();
+      return;
+    }
     form.setAttribute('data-mailto', href);
 
     statusKey = 'contact.status.ok';
@@ -174,5 +183,6 @@
 
   var initial = detectLang();
   applyLang(initial);
-  saveLang(initial, false); // keep ?lang= in the URL; store only an explicit click
+  // Rewrite the URL only if it already carries ?lang= (review R-12); store on click.
+  if (window.location.search.indexOf('lang=') !== -1) { saveLang(initial, false); }
 })();

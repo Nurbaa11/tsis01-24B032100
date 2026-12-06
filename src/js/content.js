@@ -53,7 +53,7 @@ const CONTENT = {
 
     'projects.title': 'Жобалар',
     'projects.eventhub.name': 'EventHub (топтық жоба)',
-    'projects.eventhub.text': 'Студенттер командасымен бірге жасаған іс-шараларды басқаруға арналған веб-қосымша. Мен аутентификация мен тілдерді қолдау бөлігінің тестілеу есебін жаздым.',
+    'projects.eventhub.text': 'Студенттер командасымен бірге жасаған іс-шараларды басқаруға арналған веб-қосымша. Мен аутентификация және тілдерді қолдау бөлігі бойынша тестілеу есебін жаздым.',
     'projects.eventhub.stack': 'Django REST Framework · Angular · Docker Compose',
     'projects.phonebook.name': 'Консольдік телефон кітапшасы',
     'projects.phonebook.text': 'Командалық жолда жұмыс істейтін телефон кітапшасы: контактілер PostgreSQL-де сақталады, оларды Python арқылы басқаруға болады.',
@@ -67,7 +67,7 @@ const CONTENT = {
     'plans.text': '[TO CONFIRM: оқу және мансап жоспарларым]',
 
     'contact.title': 'Байланыс',
-    'contact.lead': 'Менімен GitHub арқылы немесе төмендегі форма арқылы хабарласқан ыңғайлы. Телефон нөмірімді жарияламаймын.',
+    'contact.lead': 'Маған GitHub немесе төмендегі форма арқылы хабарласу ең оңай. Телефон нөмірімді жарияламаймын.',
     'contact.github': 'GitHub: Nurbaa11',
     'contact.form.title': 'Хабарлама жазу',
     'contact.name.label': 'Атыңыз',
@@ -81,8 +81,9 @@ const CONTENT = {
     'contact.err.name': 'Атыңызды 2–60 таңба аралығында жазыңыз.',
     'contact.err.email': 'Дұрыс электрондық пошта мекенжайын енгізіңіз, мысалы: name@example.com.',
     'contact.err.message': 'Хабарлама 10–1000 таңба аралығында болуы керек.',
-    'contact.status.ok': 'Қазір пошта қосымшаңыз ашылуы тиіс. Ештеңе болмаса, құрылғыңызда пошта бапталғанын тексеріңіз.',
+    'contact.status.ok': 'Қазір пошта қосымшаңыз ашылуы тиіс. Егер қосымша ашылмаса, құрылғыңызда пошта бапталғанын тексеріңіз.',
     'contact.status.invalid': 'Белгіленген өрістерді түзетіңіз.',
+    'contact.status.toolong': 'Хабарлама пошта сілтемесі үшін тым ұзын. Оны қысқартыңыз немесе маған GitHub арқылы жазыңыз.',
     'contact.mail.subject': 'Жеке сайттан келген хабарлама',
 
     'privacy.title': 'Құпиялылық',
@@ -107,7 +108,7 @@ const CONTENT = {
     'nav.intro': 'Обо мне',
     'nav.education': 'Образование',
     'nav.subjects': 'Предметы',
-    'nav.activities': 'Активности',
+    'nav.activities': 'Деятельность',
     'nav.projects': 'Проекты',
     'nav.plans': 'Планы',
     'nav.contact': 'Контакты',
@@ -115,7 +116,7 @@ const CONTENT = {
 
     'intro.eyebrow': 'Привет, меня зовут',
     'intro.title': 'Nurbek Khojabergen',
-    'intro.lead': 'Учусь в Казахстанско-Британском техническом университете (КБТУ) в Алматы. Изучаю программирование и разработку программного обеспечения, делаю практические проекты на Python, с базами данных и веб-технологиями.',
+    'intro.lead': 'Учусь в Казахстанско-Британском техническом университете (КБТУ) в Алматы. Изучаю программирование и разработку программного обеспечения, делаю практические проекты с использованием Python, баз данных и веб-технологий.',
     'intro.ctaProjects': 'Мои проекты',
     'intro.ctaContact': 'Связаться',
 
@@ -136,7 +137,7 @@ const CONTENT = {
     'subjects.more.name': 'Другие предметы',
     'subjects.more.text': '[TO CONFIRM: полный список пройденных предметов]',
 
-    'activities.title': 'Увлечения и достижения',
+    'activities.title': 'Деятельность и достижения',
     'activities.hobbies.name': 'Хобби',
     'activities.hobbies.text': '[TO CONFIRM: хобби]',
     'activities.achievements.name': 'Достижения',
@@ -146,10 +147,10 @@ const CONTENT = {
 
     'projects.title': 'Проекты',
     'projects.eventhub.name': 'EventHub (командный проект)',
-    'projects.eventhub.text': 'Веб-приложение для управления мероприятиями, которое мы сделали командой студентов. Я подготовил отчёт о тестировании авторизации и поддержки языков.',
+    'projects.eventhub.text': 'Веб-приложение для управления мероприятиями, которое мы сделали командой студентов. Я подготовил отчёт о тестировании аутентификации и поддержки языков.',
     'projects.eventhub.stack': 'Django REST Framework · Angular · Docker Compose',
     'projects.phonebook.name': 'Консольная телефонная книга',
-    'projects.phonebook.text': 'Телефонная книга для командной строки: контакты хранятся в PostgreSQL, а работа с ними идёт из Python.',
+    'projects.phonebook.text': 'Телефонная книга для командной строки: контакты хранятся в PostgreSQL, а управление ими реализовано на Python.',
     'projects.phonebook.stack': 'Python · PostgreSQL · psycopg2',
     'projects.checker.name': 'Проверка регистраций на мероприятие',
     'projects.checker.text': 'Инструмент для проверки регистраций на мероприятие. Сделан в двух вариантах: на Python и в Excel.',
@@ -176,6 +177,7 @@ const CONTENT = {
     'contact.err.message': 'Сообщение должно содержать от 10 до 1000 символов.',
     'contact.status.ok': 'Сейчас должно открыться ваше почтовое приложение. Если ничего не произошло, проверьте, настроена ли почта на устройстве.',
     'contact.status.invalid': 'Исправьте отмеченные поля.',
+    'contact.status.toolong': 'Сообщение слишком длинное для почтовой ссылки. Сократите его или напишите мне через GitHub.',
     'contact.mail.subject': 'Сообщение с личного сайта',
 
     'privacy.title': 'Конфиденциальность',
@@ -269,6 +271,7 @@ const CONTENT = {
     'contact.err.message': 'The message must be 10 to 1000 characters long.',
     'contact.status.ok': 'Your email app should open now. If nothing happens, check that email is set up on your device.',
     'contact.status.invalid': 'Please correct the marked fields.',
+    'contact.status.toolong': 'The message is too long for an email link. Please shorten it or contact me on GitHub.',
     'contact.mail.subject': 'Message from personal website',
 
     'privacy.title': 'Privacy',
