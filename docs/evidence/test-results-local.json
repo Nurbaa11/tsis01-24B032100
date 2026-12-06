@@ -36,9 +36,9 @@
   "test_id": "T-04",
   "ac_id": "AC-04",
   "category": "links",
-  "steps": "Check 3 external links",
+  "steps": "Check 4 external links",
   "expected": "all https, target=_blank, rel noopener, status < 400",
-  "actual": "3 links OK",
+  "actual": "4 links OK",
   "result": "PASS",
   "date": "2026-12-06",
   "evidence": ""
@@ -126,7 +126,7 @@
   "category": "language",
   "steps": "Compare CONTENT keys and values across kk, ru, en",
   "expected": "identical keys; no empty or untranslated strings",
-  "actual": "keys=82; same keys=True; empty=[]; identical-to-English=[]",
+  "actual": "keys=98; same keys=True; empty=[]; identical-to-English=[]",
   "result": "PASS",
   "date": "2026-12-06",
   "evidence": ""
@@ -148,7 +148,7 @@
   "category": "performance",
   "steps": "Load page, sum response bodies",
   "expected": "under 200 KB, no external requests",
-  "actual": "6 responses, 50010 bytes",
+  "actual": "6 responses, 56784 bytes",
   "result": "PASS",
   "date": "2026-12-06",
   "evidence": ""

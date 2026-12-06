@@ -10,9 +10,9 @@ identical for all three languages.
 |---|---|---|---|---|---|
 | intro | Name, KBTU, short focus line, two buttons | ✓ | ✓ | ✓ | Me |
 | education | KBTU, major, previous school | ✓ | ✓ | ✓ | Me (facts I confirmed) |
-| subjects | Completed subjects with one-line descriptions | ✓ | ✓ | ✓ | Me (course names as taught at KBTU) |
+| subjects | Completed subjects (PP1, PP2, Databases, Statistics, ADS, Web Development, Software Engineering) with one-line descriptions | ✓ | ✓ | ✓ | Me (course names as taught at KBTU) |
 | activities | Hobbies, achievements, extracurricular activities | ✓ | ✓ | ✓ | Me |
-| projects | Phonebook (PostgreSQL), event registration checker, EventHub team project, this website | ✓ | ✓ | ✓ | Me; EventHub is a team project, and only my own part is described |
+| projects | Phonebook (PostgreSQL), event registration checker, EventHub team project, this website, skills list | ✓ | ✓ | ✓ | Me; EventHub is a team project, and only my own part is described; skills are limited to tools used in my own projects |
 | plans | Future study and career plans | ✓ | ✓ | ✓ | Me |
 | contact | GitHub profile link, contact form | ✓ | ✓ | ✓ | Me |
 | privacy | Privacy statement | ✓ | ✓ | ✓ | Me |
