@@ -88,7 +88,7 @@ const CONTENT = {
 
     'privacy.title': 'Құпиялылық',
     'privacy.p1': 'Бұл сайт серверде ештеңе сақтамайды. Байланыс формасы деректерді ешқайда жібермейді, тек сіздің пошта қосымшаңызды ашады.',
-    'privacy.p2': 'Cookie файлдары, аналитика мен трекерлер қолданылмайды, басқа сайттардан ешқандай файл жүктелмейді.',
+    'privacy.p2': 'Сайттың өзі cookie файлдарын, аналитика мен трекерлерді қолданбайды және басқа сайттардан ешқандай файл жүктемейді. Тегін хостинг ботлардан қорғау үшін техникалық cookie орнатуы мүмкін.',
     'privacy.p3': 'Тек таңдаған тіліңіз ғана сіздің браузеріңізде (localStorage) сақталады. Оны сайт деректерін тазалау арқылы өшіруге болады.',
     'privacy.p4': 'Сайтта менің телефон нөмірім, үй мекенжайым, бағаларым, құжаттарым және басқа адамдардың суреттері жарияланбайды.',
 
@@ -182,7 +182,7 @@ const CONTENT = {
 
     'privacy.title': 'Конфиденциальность',
     'privacy.p1': 'Сайт ничего не хранит на сервере. Форма обратной связи никуда не отправляет данные — она только открывает ваше почтовое приложение.',
-    'privacy.p2': 'Здесь нет cookie, аналитики и трекеров, и ни один файл не загружается с других сайтов.',
+    'privacy.p2': 'Сам сайт не использует cookie, аналитику и трекеры и не загружает файлы с других сайтов. Бесплатный хостинг может устанавливать технический cookie для защиты от ботов.',
     'privacy.p3': 'Сохраняется только выбранный язык — в вашем браузере (localStorage). Его можно удалить, очистив данные сайта.',
     'privacy.p4': 'На сайте не публикуются мой номер телефона, домашний адрес, оценки, документы и фотографии других людей.',
 
@@ -276,7 +276,7 @@ const CONTENT = {
 
     'privacy.title': 'Privacy',
     'privacy.p1': 'This site stores nothing on a server. The contact form does not send data anywhere; it only opens your own email app.',
-    'privacy.p2': 'No cookies, analytics or trackers are used, and no files are loaded from other websites.',
+    'privacy.p2': 'The site itself uses no cookies, analytics or trackers and loads no files from other sites. The free hosting provider may set a technical cookie to block bots.',
     'privacy.p3': 'Only your language choice is saved, in your own browser (localStorage). You can remove it by clearing the site data.',
     'privacy.p4': 'This site does not publish my phone number, home address, grades, documents or photos of other people.',
 
