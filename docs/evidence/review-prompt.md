@@ -1,0 +1,7 @@
+Review the website code in C:\Users\nurrr\tsis01-24B032100\src\ (index.html, css/style.css, js/content.js, js/main.js, img/favicon.svg, .htaccess). This is a READ-ONLY review: do not create, edit or delete any file, do not run git, do not use the network.
+
+Context: requirements in C:\Users\nurrr\tsis01-24B032100\docs\01_requirements.md (FR-01..FR-12, NFR-01..NFR-08, AC-01..AC-10), design in docs\03_design.md, agent rules in AGENTS.md. The site is static, hosted on InfinityFree (Apache, HTTPS), three languages kk/ru/en, graded partly by an automated browser script that needs data-testid="lang-kk|ru|en", html lang updates, data-section markers, UTF-8, viewport, alt text, no horizontal scroll at 375 px, no http:// assets. Known and intentional: [TO CONFIRM] placeholders will be replaced with the owner's facts later; do not report them.
+
+Review against: (1) requirements and acceptance criteria, (2) security (XSS, CSP compatibility, .htaccess correctness on Apache/InfinityFree, external links, mailto handling), (3) accessibility (WCAG 2.1 AA: focus, labels, aria, contrast, reduced motion, language of parts), (4) maintainability (structure, duplication, dead code), (5) Kazakh and Russian language quality of the strings in content.js.
+
+Report at most 12 findings as a numbered list. For each: severity (high/medium/low), file and line or selector, the problem, why it matters, and a concrete suggested change. Mark clearly any finding you are not sure about. Do not include praise or a summary of what is fine.
