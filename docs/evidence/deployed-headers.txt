@@ -1,0 +1,12 @@
+# Response headers of https://nurbekturaly.freedev.app/ (real Chrome, after the host's anti-bot challenge), 2026-12-06 20:51
+status: 200
+content-type: text/html; charset=utf-8
+strict-transport-security: max-age=31536000
+content-security-policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+x-content-type-options: nosniff
+x-frame-options: DENY
+referrer-policy: strict-origin-when-cross-origin
+permissions-policy: camera=(), microphone=(), geolocation=()
+server: openresty
+cookies set by host: ['__test']
+GET /css/ (directory listing check): 403

@@ -1,0 +1,2 @@
+test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+M-01,,manual user test,"[deployed] Another person (classmate A. D.) opened https://nurbekturaly.freedev.app on his own device and used the site, including switching languages","site works for a new visitor; no blocking problems","Reported to me: everything works. No defects reported. Detailed per-step notes were not recorded",PASS,2026-12-06,owner's record in docs/04_testing.md (manual test section),

@@ -50,7 +50,8 @@ for the local release candidate. The deployed results are in
 
 ## Manual user testing
 
-See the section "Manual test with another person" at the end of this file.
+* **Another person:** see "Manual test with another person" at the end of this file (`M-01` in `tests.csv`).
+* **Me:** on the deployed site I checked all three languages on my laptop. That check found D-09.
 
 ## Defects and corrections
 
@@ -81,6 +82,15 @@ See the section "Manual test with another person" at the end of this file.
 
 ## Manual test with another person
 
-Status: **pending**. This section records only a real session with another
-person. If it does not take place before submission, it stays marked as not
-done.
+| Item | Record |
+|------|--------|
+| Tester | A classmate, A. D. The full name is withheld in this public repository; he agreed to test. |
+| When | 6 December 2026, after deployment (between 20:40 and 20:50) |
+| Where | The public site https://nurbekturaly.freedev.app on his own device |
+| What he did | Opened the site and used it, including switching languages |
+| Result reported | "Everything works." No defects were reported. |
+| Limitations | Only his overall verdict was recorded. I did not record a step-by-step protocol, timing or screenshots from his device, so this test is weaker evidence than the automated runs. |
+
+The defect found during manual checking was found by me, not the tester:
+D-09 (empty cards from a stale cached `content.js`), seen in my own browser
+on the deployed site and fixed before his test.

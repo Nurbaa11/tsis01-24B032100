@@ -1,0 +1,189 @@
+[
+ {
+  "test_id": "T-01",
+  "ac_id": "AC-01",
+  "category": "language",
+  "steps": "Open home; click KK, RU, EN",
+  "expected": "html lang = kk/ru/en, title changes, active button aria-pressed",
+  "actual": "kk: lang=kk, title='Nurbek Khojabergen — ҚБТУ студенті'; ru: lang=ru, title='Nurbek Khojabergen — студент КБТУ'; en: lang=en, title='Nurbek Khojabergen — KBTU student'",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-02",
+  "ac_id": "AC-02",
+  "category": "language",
+  "steps": "Select RU, reload page without ?lang",
+  "expected": "page opens in Russian",
+  "actual": "html lang after reload = ru",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-03",
+  "ac_id": "AC-03",
+  "category": "content",
+  "steps": "Read education section and whole page in kk, ru, en",
+  "expected": "KBTU, major and school shown; no placeholder text",
+  "actual": "KBTU found in all languages, no placeholders",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-04",
+  "ac_id": "AC-04",
+  "category": "links",
+  "steps": "Check 4 external links",
+  "expected": "all https, target=_blank, rel noopener, status < 400",
+  "actual": "4 links OK",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-05",
+  "ac_id": "AC-05",
+  "category": "responsive",
+  "steps": "Open at 375x812 in kk, ru, en; measure scroll width",
+  "expected": "no horizontal overflow; language buttons visible",
+  "actual": "overflow=0px, buttons visible=True",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": "docs/evidence/deployed-mobile-kk.png"
+ },
+ {
+  "test_id": "T-06",
+  "ac_id": "AC-06",
+  "category": "forms",
+  "steps": "Submit form with empty name and invalid email in each language",
+  "expected": "errors shown in current language; nothing sent",
+  "actual": "kk: 'Атыңызды 2–60 таңба аралығында жазыңыз. | Дұрыс электрондық пошта мекенжайын енг'; ru: 'Введите имя длиной от 2 до 60 символов. | Введите корректный адрес эл. почты, на'; en: 'Please enter a name of 2 to 60 characters. | Please enter a valid email address,'",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-07",
+  "ac_id": "AC-07",
+  "category": "forms",
+  "steps": "Fill valid name, email, message; submit",
+  "expected": "mailto: link with the message; no network request",
+  "actual": "mailto='mailto:khodjabergen@gmail.com?subject=Message%20from%20personal%20website&body=Test%20Visi'; requests after submit=[]",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-08",
+  "ac_id": "AC-08",
+  "category": "content",
+  "steps": "Read privacy section in kk, ru, en",
+  "expected": "privacy statement present in all languages",
+  "actual": "characters per language: {'kk': 556, 'ru': 533, 'en': 505}",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-09",
+  "ac_id": "AC-09",
+  "category": "accessibility",
+  "steps": "Check img alt; press Tab once; check landmarks",
+  "expected": "all images have alt; first Tab = skip link with visible outline; landmarks present",
+  "actual": "missing alt=[]; first focus=['A', 'Skip to content', 'solid']; missing landmarks=[]",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-10",
+  "ac_id": "AC-10",
+  "category": "security",
+  "steps": "Collect all requests; request the http:// URL",
+  "expected": "no http:// or third-party requests; http redirects to https",
+  "actual": "insecure=[]; third-party hosts=[]; http -> 301 https://nurbekturaly.freedev.app/",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-11",
+  "ac_id": "",
+  "category": "markers",
+  "steps": "Check data-section blocks, charset, viewport, title, description",
+  "expected": "8 sections, utf-8, viewport, meaningful title and description",
+  "actual": "missing sections=[]; charset=UTF-8; viewport=True; title='Nurbek Khojabergen — KBTU student'",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-12",
+  "ac_id": "AC-01",
+  "category": "language",
+  "steps": "Compare CONTENT keys and values across kk, ru, en",
+  "expected": "identical keys; no empty or untranslated strings",
+  "actual": "keys=98; same keys=True; empty=[]; identical-to-English=[]",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-13",
+  "ac_id": "",
+  "category": "error handling",
+  "steps": "Open ?lang=xx; open with localStorage blocked and click KK",
+  "expected": "falls back to a supported language; switching still works; no JS errors",
+  "actual": "?lang=xx -> en; blocked storage -> kk; errors=[]",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-14",
+  "ac_id": "",
+  "category": "performance",
+  "steps": "Load page, sum response bodies",
+  "expected": "under 200 KB, no external requests",
+  "actual": "7 responses, 57800 bytes",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-17",
+  "ac_id": "AC-06",
+  "category": "error handling",
+  "steps": "RU: submit a 980-character Cyrillic message",
+  "expected": "translated 'too long' message; no mailto link opened",
+  "actual": "status='Сообщение слишком длинное для почтовой ссылки. Сократите его или напишите мне через GitHub.'; data-mailto set=False",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-15",
+  "ac_id": "AC-01",
+  "category": "responsive",
+  "steps": "Full-page desktop screenshots 1280 px in kk, ru, en",
+  "expected": "layout readable, no clipped text",
+  "actual": "screenshots saved (reviewed by eye)",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": "docs/evidence/deployed-desktop-kk.png"
+ },
+ {
+  "test_id": "T-16",
+  "ac_id": "AC-01",
+  "category": "compatibility",
+  "steps": "Open in Microsoft Edge, switch RU to KK",
+  "expected": "works the same as in Chrome",
+  "actual": "Edge: lang=kk, missing sections=[]",
+  "result": "PASS",
+  "date": "2026-12-06",
+  "evidence": ""
+ }
+]
